@@ -8,6 +8,10 @@ Upload your CV and answer a few questions about your experience and preferences.
 
 **[Start re:work in Telegram](https://t.me/rework_job_agent)**
 
+## Business model
+
+re:work plans to offer paid subscriptions for ongoing vacancy monitoring and personalized job digests in Telegram.
+
 ## Get your first shortlist
 
 1. Open the bot in a private Telegram chat and press **Start**.
