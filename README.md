@@ -46,15 +46,6 @@ The percentage measures how much of a vacancy's requirements the profile support
 
 This repository contains a snapshot of the pilot's [Telegram digest renderer](digest.mjs), an illustrative example and [tests](test/digest.test.mjs). The running bot also handles onboarding, CV import, profile updates, vacancy discovery and scheduled searches. Its private runtime and user materials are not included here.
 
-With Node.js 24 or later, run from the repository root:
-
-```sh
-npm run demo
-npm test
-```
-
-These commands run offline using Node's standard library. The demo renders an already assessed sample feed, including the overview, first job card and button actions.
-
 ## Roadmap
 
 - Prepare a tailored CV for a selected job directly in Telegram.
